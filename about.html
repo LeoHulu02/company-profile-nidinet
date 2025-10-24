@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NIDINET | About Us</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: { extend: { colors: { earth: { DEFAULT: '#5C4033', 50: '#F5F0EE', 100: '#EAE2DE', 200: '#D6C4BD', 300: '#C0A69C', 400: '#A9877A', 500: '#8F6F62', 600: '#75564A', 700: '#5C4033', 800: '#463125', 900: '#312218' }, leaf: { DEFAULT: '#2F9E44' }, sea: { DEFAULT: '#0EA5E9' } }, fontFamily: { sans: ['Poppins','ui-sans-serif','system-ui'] }, container: { center: true, padding: '1rem' } } }
+      }
+    </script>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body class="font-sans bg-earth-50 text-earth-900">
+    <header class="sticky top-0 z-40 backdrop-blur bg-earth-50/80 border-b border-earth-200">
+      <nav class="container flex items-center justify-between py-3">
+        <a href="index.html" class="flex items-center gap-2">
+          <span class="inline-block rounded bg-leaf px-2 py-1 text-white text-xs">NIDINET</span>
+          <span id="nav_brand" class="text-earth-900 font-semibold">Nias Digital Tourism Network</span>
+        </a>
+        <ul class="hidden md:flex items-center gap-6">
+          <li><a id="nav_home" class="hover:text-sea" href="index.html">Home</a></li>
+          <li><a id="nav_about" class="hover:text-sea" href="about.html">About Us</a></li>
+          <li><a id="nav_destinations" class="hover:text-sea" href="destinations.html">Destinations</a></li>
+        </ul>
+        <div class="flex items-center gap-3">
+          <div class="flex items-center gap-1 text-sm">
+            <button class="px-2 py-1 rounded hover:bg-earth-100" data-lang="id">ID</button>
+            <span class="text-earth-300">|</span>
+            <button class="px-2 py-1 rounded hover:bg-earth-100" data-lang="en">EN</button>
+          </div>
+          <button id="nav-toggle" class="md:hidden p-2 rounded hover:bg-earth-100" aria-controls="mobile-menu" aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+      </nav>
+      <div id="mobile-menu" class="container md:hidden hidden border-t border-earth-200">
+        <ul class="flex flex-col py-3 gap-2">
+          <li><a id="m_nav_home" class="py-2 px-1 rounded hover:bg-earth-100" href="index.html">Home</a></li>
+          <li><a id="m_nav_about" class="py-2 px-1 rounded hover:bg-earth-100" href="about.html">About Us</a></li>
+          <li><a id="m_nav_destinations" class="py-2 px-1 rounded hover:bg-earth-100" href="destinations.html">Destinations</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <main class="pt-6">
+      <!-- Latar Belakang -->
+      <section class="py-10">
+        <div class="container container-narrow">
+          <h1 id="about_title" class="text-3xl md:text-4xl font-extrabold">About NIDINET</h1>
+          <p id="about_background" class="mt-4 text-earth-800 text-measure">NIDINET dibangun untuk mempromosikan potensi wisata Pulau Nias melalui transformasi digital dan pemberdayaan masyarakat lokal. Kami mengkurasi narasi autentik, menyiapkan kanal promosi yang kredibel, dan membangun jejaring kolaborasi lintas sektor.</p>
+        </div>
+      </section>
+
+      <!-- Visi -->
+      <section class="py-8 bg-white">
+        <div class="container container-narrow">
+          <h2 id="about_vision_title" class="text-2xl md:text-3xl font-extrabold">Visi</h2>
+          <p id="about_vision_text" class="mt-3 text-earth-800 text-measure">Menjadikan Pulau Nias sebagai destinasi wisata digital berkelanjutan yang dikenal dunia melalui inovasi teknologi dan pemberdayaan masyarakat lokal.</p>
+        </div>
+      </section>
+
+      <!-- Misi -->
+      <section class="py-8">
+        <div class="container container-narrow">
+          <h2 id="about_mission_title" class="text-2xl md:text-3xl font-bold">Misi</h2>
+          <ul class="mt-4 space-y-3 list-none">
+            <li class="flex items-start gap-3"><span class="inline-flex h-7 w-7 items-center justify-center rounded bg-leaf/20 text-leaf">✓</span><span id="about_mission_1">Mendorong literasi digital bagi pelaku pariwisata dan UMKM.</span></li>
+            <li class="flex items-start gap-3"><span class="inline-flex h-7 w-7 items-center justify-center rounded bg-sea/20 text-sea">✓</span><span id="about_mission_2">Membangun ekosistem promosi yang terpercaya dan terukur.</span></li>
+            <li class="flex items-start gap-3"><span class="inline-flex h-7 w-7 items-center justify-center rounded bg-leaf/20 text-leaf">✓</span><span id="about_mission_3">Menghubungkan komunitas lokal dengan jejaring global.</span></li>
+            <li class="flex items-start gap-3"><span class="inline-flex h-7 w-7 items-center justify-center rounded bg-sea/20 text-sea">✓</span><span id="about_mission_4">Mengangkat cerita autentik dan nilai-nilai budaya Nias.</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Tim & Nilai-Nilai -->
+      <section class="py-10 bg-earth-100">
+        <div class="container">
+          <h2 id="about_team_title" class="text-2xl md:text-3xl font-bold">Tim & Nilai-Nilai</h2>
+          <p id="about_values_intro" class="mt-3 text-earth-800">Nilai kami: Digitalisasi, Kolaborasi, Pemberdayaan.</p>
+          <div class="mt-6 grid grid-cols-1 gap-6">
+            <div class="rounded-lg bg-white border border-earth-200 p-6 flex items-center gap-6">
+              <img src="asset/profile/profile-ricky.jpeg" alt="Foto profil Ricky" class="h-24 w-24 rounded-full object-cover border border-earth-200" loading="lazy" decoding="async" />
+              <div>
+                <h3 class="font-semibold">Ricky</h3>
+                <p class="text-sm text-earth-700">Founder / Koordinator NIDINET</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="py-10 bg-earth-900 text-white">
+      <div class="container">© <span id="about_footer_year">2025</span> NIDINET</div>
+    </footer>
+
+    <script src="./main.js" defer></script>
+  </body>
+</html>

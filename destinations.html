@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NIDINET | Destinations</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: { extend: { colors: { earth: { DEFAULT: '#5C4033', 50: '#F5F0EE', 100: '#EAE2DE', 200: '#D6C4BD', 300: '#C0A69C', 400: '#A9877A', 500: '#8F6F62', 600: '#75564A', 700: '#5C4033', 800: '#463125', 900: '#312218' }, leaf: { DEFAULT: '#2F9E44' }, sea: { DEFAULT: '#0EA5E9' } }, fontFamily: { sans: ['Poppins','ui-sans-serif','system-ui'] }, container: { center: true, padding: '1rem' } } }
+      }
+    </script>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body class="font-sans bg-earth-50 text-earth-900">
+    <header class="sticky top-0 z-40 backdrop-blur bg-earth-50/80 border-b border-earth-200">
+      <nav class="container flex items-center justify-between py-3">
+        <a href="index.html" class="flex items-center gap-2">
+          <span class="inline-block rounded bg-leaf px-2 py-1 text-white text-xs">NIDINET</span>
+          <span id="nav_brand" class="text-earth-900 font-semibold">Nias Digital Tourism Network</span>
+        </a>
+        <ul class="hidden md:flex items-center gap-6">
+          <li><a id="nav_home" class="hover:text-sea" href="index.html">Home</a></li>
+          <li><a id="nav_about" class="hover:text-sea" href="about.html">About Us</a></li>
+          <li><a id="nav_destinations" class="hover:text-sea" href="destinations.html">Destinations</a></li>
+        </ul>
+        <div class="flex items-center gap-3">
+          <div class="flex items-center gap-1 text-sm">
+            <button class="px-2 py-1 rounded hover:bg-earth-100" data-lang="id">ID</button>
+            <span class="text-earth-300">|</span>
+            <button class="px-2 py-1 rounded hover:bg-earth-100" data-lang="en">EN</button>
+          </div>
+          <button id="nav-toggle" class="md:hidden p-2 rounded hover:bg-earth-100" aria-controls="mobile-menu" aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+      </nav>
+      <div id="mobile-menu" class="container md:hidden hidden border-t border-earth-200">
+        <ul class="flex flex-col py-3 gap-2">
+          <li><a id="m_nav_home" class="py-2 px-1 rounded hover:bg-earth-100" href="index.html">Home</a></li>
+          <li><a id="m_nav_about" class="py-2 px-1 rounded hover:bg-earth-100" href="about.html">About Us</a></li>
+          <li><a id="m_nav_destinations" class="py-2 px-1 rounded hover:bg-earth-100" href="destinations.html">Destinations</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <main class="pt-6">
+      <!-- Heading -->
+      <section class="py-10">
+        <div class="container">
+          <h1 id="dest_title" class="text-3xl md:text-4xl font-extrabold">Destinations</h1>
+          <p id="dest_subtitle" class="mt-3 text-earth-800 text-measure">Temukan keindahan alam dan budaya Nias melalui galeri visual.</p>
+        </div>
+      </section>
+
+      <!-- Filter/Tabs -->
+      <!-- <section class="py-2">
+        <div class="container flex flex-wrap gap-2">
+          <button id="filter_nature" class="px-4 py-2 rounded bg-earth-100 hover:bg-earth-200">Alam</button>
+          <button id="filter_culture" class="px-4 py-2 rounded bg-earth-100 hover:bg-earth-200">Budaya</button>
+          <button id="filter_culinary" class="px-4 py-2 rounded bg-earth-100 hover:bg-earth-200">Kuliner</button>
+          <button id="filter_village" class="px-4 py-2 rounded bg-earth-100 hover:bg-earth-200">Desa Wisata</button>
+        </div>
+      </section> -->
+
+      <!-- Galeri Visual -->
+      <section class="py-8">
+        <div class="container grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="rounded-lg overflow-hidden shadow-sm hover-soft">
+            <img class="h-56 w-full object-cover img-smooth" src="asset/pantai/pantai-sorake.jpeg" alt="Pantai pasir putih Nias" loading="lazy" decoding="async" />
+            <div class="p-4 bg-white">
+              <h3 class="font-semibold">Pantai Sorake</h3>
+              <p class="text-sm text-earth-700">Surganya dunia surfing</p>
+            </div>
+          </div>
+          <div class="rounded-lg overflow-hidden shadow-sm hover-soft">
+            <img class="h-56 w-full object-cover img-smooth" src="asset/budaya/budaya-lompat-batu.jpeg" alt="Tradisi lompat batu Nias" loading="lazy" decoding="async" />
+            <div class="p-4 bg-white">
+              <h3 class="font-semibold">Tradisi Lompat Batu</h3>
+              <p class="text-sm text-earth-700">Budaya khas Nias yang mendunia.</p>
+            </div>
+          </div>
+          <div class="rounded-lg overflow-hidden shadow-sm hover-soft">
+            <img class="h-56 w-full object-cover img-smooth" src="asset/budaya/budaya-tari-perang.jpeg" alt="Kuliner dan budaya Nias" loading="lazy" decoding="async" />
+            <div class="p-4 bg-white">
+              <h3 class="font-semibold">Tradisi Tari Perang</h3>
+              <p class="text-sm text-earth-700">Budaya khas Nias yang memikat.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA Virtual Tour -->
+      <section class="py-10 bg-earth-100">
+        <div class="container flex flex-col md:flex-row items-center justify-between gap-4">
+          <div>
+            <h3 id="dest_cta_title" class="text-xl font-bold text-earth-900">Jelajahi Virtual Tour Nias</h3>
+            <p id="dest_cta_subtitle" class="text-earth-700">Rasakan pengalaman interaktif dari destinasi unggulan.</p>
+          </div>
+          <a id="dest_cta_btn" href="#virtual-tour" class="inline-flex items-center gap-2 px-5 py-3 rounded-md bg-sea text-white hover:bg-sea/90 hover-soft focus-ring">Mulai Virtual Tour</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="py-10 bg-earth-900 text-white">
+      <div class="container">© <span id="dest_footer_year">2025</span> NIDINET</div>
+    </footer>
+
+    <script src="./main.js" defer></script>
+  </body>
+</html>

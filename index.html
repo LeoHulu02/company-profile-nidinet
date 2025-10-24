@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="NIDINET - Nias Digital Tourism Network. Company Profile untuk promosi wisata Nias, transformasi digital, dan pemberdayaan masyarakat lokal." />
+    <title>NIDINET | Nias Digital Tourism Network</title>
+
+    <!-- Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet" />
+
+    <!-- Tailwind CDN for rapid dev -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              earth: { DEFAULT: '#5C4033', 50: '#F5F0EE', 100: '#EAE2DE', 200: '#D6C4BD', 300: '#C0A69C', 400: '#A9877A', 500: '#8F6F62', 600: '#75564A', 700: '#5C4033', 800: '#463125', 900: '#312218' },
+              leaf: { DEFAULT: '#2F9E44' },
+              sea: { DEFAULT: '#0EA5E9' }
+            },
+            fontFamily: {
+              sans: ['Poppins', 'ui-sans-serif','system-ui','Segoe UI','Roboto','Helvetica Neue','Arial']
+            },
+            container: { center: true, padding: '1rem' }
+          }
+        }
+      }
+    </script>
+
+    <!-- Custom utilities -->
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="preload" as="image" href="asset/hero-banner/hero-banner.jpeg" />
+  </head>
+
+  <body class="font-sans bg-earth-50 text-earth-900">
+    <!-- Header / Navigation -->
+    <header class="fixed top-0 left-0 right-0 z-50">
+      <div class="backdrop-blur bg-earth-50/80 border-b border-earth-200">
+        <nav class="container flex items-center justify-between py-3">
+          <a href="index.html" class="flex items-center gap-2">
+            <span class="inline-block rounded bg-leaf px-2 py-1 text-white text-xs">NIDINET</span>
+            <span id="nav_brand" class="text-earth-900 font-semibold">Nias Digital Tourism Network</span>
+          </a>
+          <!-- Desktop menu -->
+          <ul class="hidden md:flex items-center gap-6">
+            <li><a id="nav_home" class="hover:text-sea" href="index.html">Home</a></li>
+            <li><a id="nav_about" class="hover:text-sea" href="about.html">About Us</a></li>
+            <li><a id="nav_destinations" class="hover:text-sea" href="destinations.html">Destinations</a></li>
+            <li><a id="nav_partners" class="hover:text-sea" href="#partners">Partners</a></li>
+          </ul>
+          <!-- Language + Hamburger -->
+          <div class="flex items-center gap-3">
+            <div class="flex items-center gap-1 text-sm" aria-label="Language switch">
+              <button class="px-2 py-1 rounded hover:bg-earth-100" data-lang="id" id="lang_id">ID</button>
+              <span class="text-earth-300">|</span>
+              <button class="px-2 py-1 rounded hover:bg-earth-100" data-lang="en" id="lang_en">EN</button>
+            </div>
+            <button id="nav-toggle" class="md:hidden p-2 rounded hover:bg-earth-100" aria-controls="mobile-menu" aria-expanded="false" aria-label="Toggle navigation">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+            </button>
+          </div>
+        </nav>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="container md:hidden hidden border-t border-earth-200">
+          <ul class="flex flex-col py-3 gap-2">
+            <li><a id="m_nav_home" class="py-2 px-1 rounded hover:bg-earth-100" href="index.html">Home</a></li>
+            <li><a id="m_nav_about" class="py-2 px-1 rounded hover:bg-earth-100" href="about.html">About Us</a></li>
+            <li><a id="m_nav_destinations" class="py-2 px-1 rounded hover:bg-earth-100" href="destinations.html">Destinations</a></li>
+            <li><a id="m_nav_partners" class="py-2 px-1 rounded hover:bg-earth-100" href="#partners">Partners</a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <main class="pt-16">
+      <!-- Hero Banner -->
+      <section class="relative h-screen">
+        <div class="absolute inset-0 bg-cover bg-center" style="background-image:url('asset/hero-banner/hero-banner.jpeg');"></div>
+        <div class="absolute inset-0 bg-gradient-to-b from-earth-900/60 via-earth-800/40 to-earth-900/60"></div>
+        <div class="relative container h-full flex items-center">
+          <div class="max-w-2xl text-white">
+            <h1 id="hero_title" class="text-3xl md:text-5xl font-extrabold text-shadow-lg">Connecting Nias to the World</h1>
+            <p id="hero_subtitle" class="mt-3 md:mt-4 text-base md:text-lg text-white/90 text-shadow">Transformasi Digital & Pemberdayaan Masyarakat Lokal.</p>
+            <div class="mt-6 flex flex-wrap gap-3">
+              <a id="hero_cta_dest" href="destinations.html" class="inline-flex items-center gap-2 px-5 py-3 rounded-md bg-sea text-white hover:bg-sea/90 hover-soft focus-ring">
+                <span>Explore Destinations</span>
+              </a>
+              <a id="hero_cta_partners" href="#partners" class="inline-flex items-center gap-2 px-5 py-3 rounded-md bg-leaf text-white hover:bg-leaf/90 hover-soft focus-ring">
+                <span>Join as Partner</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sekilas NIDINET -->
+      <section class="py-12 md:py-16">
+        <div class="container grid md:grid-cols-2 gap-8 items-center">
+          <div>
+            <h2 id="intro_title" class="text-2xl md:text-3xl font-bold text-earth-900">Jembatan Tradisi & Digital</h2>
+            <p id="intro_body" class="mt-3 text-earth-800 text-measure">NIDINET hadir sebagai jaringan pariwisata digital yang menghubungkan budaya, alam, dan masyarakat Nias dengan dunia. Kami memanfaatkan teknologi untuk promosi yang kredibel, mempercepat adopsi digital, dan membuka peluang ekonomi lokal.
+            </p>
+          </div>
+          <div class="glass rounded-xl p-6">
+            <div class="grid grid-cols-2 gap-4 text-sm text-earth-800">
+              <div class="flex items-center gap-3">
+                <span class="inline-flex h-9 w-9 items-center justify-center rounded bg-sea/20 text-sea">🌐</span>
+                <span id="intro_stat_1">Jaringan Digital Pariwisata</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="inline-flex h-9 w-9 items-center justify-center rounded bg-leaf/20 text-leaf">🤝</span>
+                <span id="intro_stat_2">Kolaborasi Masyarakat & Mitra</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="inline-flex h-9 w-9 items-center justify-center rounded bg-sea/20 text-sea">⚡</span>
+                <span id="intro_stat_3">Promosi Cepat & Kredibel</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="inline-flex h-9 w-9 items-center justify-center rounded bg-leaf/20 text-leaf">📈</span>
+                <span id="intro_stat_4">Dampak Ekonomi Lokal</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Fitur Inti -->
+      <section class="py-12 md:py-16 bg-white">
+        <div class="container">
+          <h2 id="features_title" class="text-2xl md:text-3xl font-bold text-earth-900">Fitur Inti</h2>
+          <div class="mt-6 grid grid-cols-2 lg:grid-cols-4 gap-4">
+            <!-- Virtual Tour -->
+            <a class="group block rounded-lg border border-earth-200 bg-earth-50 hover:bg-earth-100 hover-soft p-4" href="#virtual-tour">
+              <div class="flex items-center gap-3">
+                <span class="inline-flex h-10 w-10 items-center justify-center rounded bg-sea/20 text-sea">🗺️</span>
+                <h3 id="feature_virtual" class="font-semibold text-earth-900">Virtual Tour</h3>
+              </div>
+              <p id="feature_virtual_desc" class="mt-2 text-sm text-earth-700">Jelajahi destinasi Nias secara interaktif melalui tur virtual.</p>
+            </a>
+            <!-- Marketplace Desa Wisata -->
+            <a class="group block rounded-lg border border-earth-200 bg-earth-50 hover:bg-earth-100 hover-soft p-4" href="#marketplace">
+              <div class="flex items-center gap-3">
+                <span class="inline-flex h-10 w-10 items-center justify-center rounded bg-sea/20 text-sea">🛍️</span>
+                <h3 id="feature_market" class="font-semibold text-earth-900">Marketplace Desa Wisata</h3>
+              </div>
+              <p id="feature_market_desc" class="mt-2 text-sm text-earth-700">Produk lokal dan paket wisata dalam satu platform.</p>
+            </a>
+            <!-- Pelatihan Literasi Digital -->
+            <a class="group block rounded-lg border border-earth-200 bg-earth-50 hover:bg-earth-100 hover-soft p-4" href="#pelatihan">
+              <div class="flex items-center gap-3">
+                <span class="inline-flex h-10 w-10 items-center justify-center rounded bg-sea/20 text-sea">🎓</span>
+                <h3 id="feature_training" class="font-semibold text-earth-900">Pelatihan Literasi Digital</h3>
+              </div>
+              <p id="feature_training_desc" class="mt-2 text-sm text-earth-700">Meningkatkan kapasitas masyarakat dan pelaku pariwisata.</p>
+            </a>
+            <!-- Kampanye Promosi -->
+            <a class="group block rounded-lg border border-earth-200 bg-earth-50 hover:bg-earth-100 hover-soft p-4" href="#kampanye">
+              <div class="flex items-center gap-3">
+                <span class="inline-flex h-10 w-10 items-center justify-center rounded bg-sea/20 text-sea">📣</span>
+                <h3 id="feature_campaign" class="font-semibold text-earth-900">Kampanye Promosi</h3>
+              </div>
+              <p id="feature_campaign_desc" class="mt-2 text-sm text-earth-700">Promosi terukur dengan data dan narasi autentik.</p>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA Bar -->
+      <section class="py-10 bg-earth-100">
+        <div class="container flex flex-col md:flex-row items-center justify-between gap-4">
+          <div>
+            <h3 id="cta_title" class="text-xl font-bold text-earth-900">Siap menjelajah Nias dan berkolaborasi?</h3>
+            <p id="cta_subtitle" class="text-earth-700">Temukan destinasi dan jadi mitra NIDINET.</p>
+          </div>
+          <div class="flex flex-wrap gap-3">
+            <a id="cta_btn_dest" href="destinations.html" class="inline-flex items-center gap-2 px-5 py-3 rounded-md bg-sea text-white hover:bg-sea/90 hover-soft focus-ring">Destinations</a>
+            <a id="cta_btn_partners" href="#partners" class="inline-flex items-center gap-2 px-5 py-3 rounded-md bg-leaf text-white hover:bg-leaf/90 hover-soft focus-ring">Partners</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Partners (placeholder) -->
+      <section id="partners" class="py-12">
+        <div class="container">
+          <h2 id="partners_title" class="text-2xl md:text-3xl font-bold text-earth-900">Mitra Kami</h2>
+          <p id="partners_body" class="mt-3 text-earth-700 text-measure">Ekosistem digital pariwisata yang mendukung NIDINET.</p>
+          <div class="mt-6 grid grid-cols-2 md:grid-cols-4 gap-4">
+            <div class="h-20 rounded bg-white border border-earth-200 flex items-center justify-center p-3">
+              <img src="asset/mitra/bumn.png" alt="BUMN" class="h-12 w-auto object-contain" loading="lazy" decoding="async" />
+            </div>
+            <div class="h-20 rounded bg-white border border-earth-200 flex items-center justify-center p-3">
+              <img src="asset/mitra/indomaret.png" alt="Indomaret" class="h-12 w-auto object-contain" loading="lazy" decoding="async" />
+            </div>
+            <div class="h-20 rounded bg-white border border-earth-200 flex items-center justify-center p-3">
+              <img src="asset/mitra/pemerintah-nias-selatan.jpeg" alt="Pemerintah Kabupaten Nias Selatan" class="h-12 w-auto object-contain" loading="lazy" decoding="async" />
+            </div>
+            <div class="h-20 rounded bg-white border border-earth-200 flex items-center justify-center p-3">
+              <img src="asset/mitra/sorake.jpeg" alt="Sorake" class="h-12 w-auto object-contain" loading="lazy" decoding="async" />
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="py-10 bg-earth-900 text-white">
+      <div class="container grid md:grid-cols-3 gap-8">
+        <div>
+          <h4 class="font-semibold">NIDINET</h4>
+          <p id="footer_about" class="mt-3 text-white/80 text-sm">Nias Digital Tourism Network — Menghubungkan budaya, alam, dan masyarakat Nias dengan dunia melalui inovasi digital.</p>
+        </div>
+        <div>
+          <h4 id="footer_links_title" class="font-semibold">Links</h4>
+          <ul class="mt-3 space-y-2 text-sm text-white/80">
+            <li><a id="footer_link_home" href="index.html" class="hover:text-sea">Home</a></li>
+            <li><a id="footer_link_about" href="about.html" class="hover:text-sea">About Us</a></li>
+            <li><a id="footer_link_destinations" href="destinations.html" class="hover:text-sea">Destinations</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 id="footer_contact_title" class="font-semibold">Kontak</h4>
+          <p id="footer_contact_body" class="mt-3 text-white/80 text-sm">Email: nidinet.foryou@gmail.com</p>
+          <p id="footer_contact_body" class="mt-3 text-white/80 text-sm">No HP: +62 822 5977 4781</p>
+        </div>
+      </div>
+      <div class="container mt-8 text-xs text-white/60">© <span id="footer_copyright">2025 NIDINET</span>. All rights reserved.</div>
+    </footer>
+
+    <script src="./main.js" defer></script>
+  </body>
+</html>
